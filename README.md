@@ -1,5 +1,5 @@
-A little corner of the internet about me, what I build, and what I find interesting.
+# hey, i'm vaibhav.
 
-Made with curiosity (and probably too much CSS).
+a little corner of the internet where i keep my work, projects, and assorted experiments.
 
-**Vaibhav Gupta**
+have a look around.
