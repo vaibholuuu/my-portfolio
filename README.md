@@ -1,5 +1,5 @@
 # hey, i'm vaibhav.
 
-a little corner of the internet where i keep my work, projects, and assorted experiments.
+this is a collection of things i've made, things i'm curious about, and things i'm still figuring out.
 
 have a look around.
